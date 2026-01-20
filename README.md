@@ -1,5 +1,9 @@
 # hermes-llama parser (vllm)
 
+> [!NOTE]
+> This implementation has been contributed to vLLM upstream.
+> See [vllm-project/vllm#16890](https://github.com/vllm-project/vllm/pull/16890) for details.
+
 This code is a hermes tool call parser for llama that works on vllm.
 It adds a buffer function that prevents fragmentation with the "<", "tool", "_call", ">" tokens when training or prompting the llama model with the format defined in NousResearch/Hermes-Function-Calling without additional tokens.
 You can check the original hermes parser at the link below.
